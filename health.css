@@ -1,0 +1,51 @@
+/* the yellow copy */
+:root {
+  --slip: light-dark(#ffe04f, #362c04); --sheet: light-dark(#fffef8, #1e1802); --rule: light-dark(#dad9d2, #4d4112);
+  --soft: light-dark(#585b78, #c6bd97); --text: light-dark(#1d1f3a, #f4eedb); --wash: light-dark(#eceefc, #33290a); --field: light-dark(#ffffff, #2a2205);
+}
+.tally { display: grid; gap: 0; margin-top: 14px !important; padding: 0; list-style: none; }
+.tally button { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 4px 8px; border: 0; border-bottom: 1px solid var(--rule); background: none; text-align: left; cursor: pointer; line-height: 1.2; }
+.tally button b { flex: 0 0 24px; font-size: 18px; color: var(--ink); }
+.tally button i { flex: 0 0 auto; margin-left: auto; width: 16px; height: 9px; border: solid var(--stamp); border-width: 0 0 3px 3px; transform: rotate(-45deg) translate(2px, -3px); visibility: hidden; }
+.tally .done i { visibility: visible; }
+.tally [aria-current] { background: var(--wash); box-shadow: inset 0 0 0 2px var(--ink); border-radius: 6px; font-weight: 600; }
+
+.ask { min-height: 470px; display: flex; flex-direction: column; }
+.ask h2 { max-width: 22ch; font-size: clamp(26px, 3.6vw, 38px); }
+.ask h2:focus, .result h2:focus { outline: none; }
+.answers { display: grid; gap: 10px; margin: 26px 0 20px; max-width: 620px; }
+.answers button { min-height: 58px; padding: 12px 18px; border: 1.5px solid var(--ink); border-radius: 6px; background: var(--field); color: var(--text); font-size: 18px; line-height: 1.3; text-align: left; cursor: pointer; }
+.answers button:hover { background: var(--wash); }
+.answers [aria-pressed=true] { background: var(--ink); color: var(--sheet); font-weight: 600; }
+.moves { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-top: auto; }
+
+.finding { display: flex; flex-wrap: wrap; gap: 18px 32px; align-items: center; justify-content: space-between; }
+.finding > :first-child { flex: 1 1 320px; }
+.stamp b { font-size: 46px; line-height: 1; }
+.example { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 20px; margin-bottom: 20px; padding: 6px 14px; background: var(--wash); border-radius: 6px; color: var(--ink); font-weight: 600; }
+.fixes { list-style: none; padding: 0; margin-top: 8px; counter-reset: f; }
+.fixes li { counter-increment: f; display: grid; grid-template-columns: 44px minmax(0, 1fr); padding: 20px 0; border-bottom: 1px solid var(--rule); }
+.fixes li::before { content: counter(f); font-size: 38px; font-weight: 800; font-stretch: 118%; line-height: 1; color: var(--stamp); }
+.fixes p { margin-top: 6px; max-width: 64ch; }
+.fixes b { color: var(--ink); }
+.fixes li:last-child { border-bottom: 0; padding-bottom: 0; }
+.areas { display: grid; gap: 12px; margin-top: 16px; }
+.areas div { display: flex; align-items: center; gap: 14px; }
+.areas span { flex: 0 0 126px; }
+.areas .bar { flex: 1 1 60px; height: 16px; background: var(--wash); border-radius: 0 4px 4px 0; }
+.areas .bar i { display: block; height: 100%; width: var(--w); background: var(--mark); border-radius: 0 4px 4px 0; }
+.areas .n { flex: 0 0 62px; }
+.end { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+.marks td:last-child { width: 70px; }
+.marks small { display: block; font-size: 15px; color: var(--soft); }
+
+@media (max-width: 860px) {
+  .tally { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+  .tally button { justify-content: center; gap: 4px; padding: 4px; border: 1.5px solid var(--rule); border-radius: 6px; }
+  .tally button span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tally button b { flex: 0 0 auto; }
+  .tally button i { display: none; margin-left: 2px; width: 12px; height: 7px; }
+  .tally .done i { display: block; }
+  .ask { min-height: 420px; }
+  .stub .wide-only { display: none; }
+}

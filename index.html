@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business health check</title>
+<meta name="claude:search" content="A ten question check for small business owners. A person answers one question at a time and gets a score out of 100, five area scores and what to fix first. Looks like a yellow bill book with a red rubber stamp for the score. Also known as a business diagnostic, scorecard or self-assessment quiz.">
+<meta name="description" content="Answer ten questions about your business and get a score out of 100, with the three things to fix first.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&display=swap">
+<link rel="stylesheet" href="bill.css">
+<link rel="stylesheet" href="health.css">
+</head>
+<body>
+<header class="top wrap">
+  <h1>Business health check</h1>
+  <p>Answer ten questions about your business. You get a score and the three things to fix first.</p>
+</header>
+
+<main class="wrap">
+  <div class="book">
+    <section class="stub" aria-label="Your progress">
+      <h3 id="where" aria-live="polite">Question 1 of 10</h3>
+      <ol class="tally" id="tally"></ol>
+      <p class="note wide-only">Your answers stay on this device. Pick the closest answer. If you aren't sure, that tells you something too.</p>
+    </section>
+    <div class="holes" aria-hidden="true"></div>
+    <section class="bill" id="bill" aria-label="The check"></section>
+  </div>
+  <div class="torn" aria-hidden="true"></div>
+</main>
+
+<section class="how wrap" aria-labelledby="howTitle">
+  <h2 id="howTitle">How the score works</h2>
+  <div class="cols">
+    <div><h3>Points</h3><p>Every question has four answers, worth 0, 3, 7 and 10 points. Ten best answers make 100. No question counts more than another.</p></div>
+    <div><h3>What to fix first</h3><p>The answer with the fewest points comes first. When two are equal, cash comes before profit, then customers, getting found and day-to-day work, because running out of cash hurts soonest.</p></div>
+    <div><h3>What the words mean</h3><p>Under 40 is Needs attention. 40 to 69 is Steady, with gaps. 70 to 89 is Healthy. 90 and above is Strong.</p></div>
+    <div><h3>What this can't tell you</h3><p>The questions and points are a simple guide, not an industry standard or an average of other businesses. Use the score to compare your business with itself in three months.</p></div>
+  </div>
+</section>
+<footer class="wrap"><p>Made by Saud EK, BBA in Business Analytics and Digital Marketing, using AI tools. <a href="https://www.linkedin.com/in/saudek">LinkedIn</a></p></footer>
+
+<script src="questions.js"></script>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
