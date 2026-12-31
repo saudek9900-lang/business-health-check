@@ -2,6 +2,8 @@
 
 Ten questions about a small business. The owner gets a score out of 100 and the three things to fix first.
 
+**Try it live:** [business-health-check-phi.vercel.app](https://business-health-check-phi.vercel.app)
+
 ## The business question
 
 An owner with ten problems usually works on the loudest one. This check puts the problems in order, so the most urgent one gets fixed first.
