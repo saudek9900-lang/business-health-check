@@ -1,6 +1,6 @@
 # Business health check
 
-Ten questions about a small business. The owner gets a score out of 100 and the three things to fix first.
+Ten questions about a business. The owner gets a score out of 100 and the three things to fix first.
 
 **Try it live:** [business-health-check-phi.vercel.app](https://business-health-check-phi.vercel.app)
 
